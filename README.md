@@ -1,16 +1,54 @@
-# React + Vite
+🛒 Basic E-commerce Cart (Redux Toolkit)
+A simple and clean E-commerce Cart Application built with React + Redux Toolkit.
+This project demonstrates how to manage global state using Redux in a real-world shopping cart scenario.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Tech Stack:-
 
-## React Compiler
+⚛️ React
+🧠 Redux Toolkit
+🎨 Tailwind CSS
+🔀 React Router DOM
+🎯 Lucide React Icons
+⚡ Vite
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
 
-## Expanding the ESLint configuration
+📌 Features:-
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+✅ Add product to cart
+✅ Remove product from cart
+✅ Update product quantity
+✅ Clear entire cart
+✅ Dynamic cart state management using Redux Toolkit
+✅ Clean UI with Tailwind CSS
+✅ Routing using React Router DOM
+
+🌐 Live Demo:-
+https://redux-shopping-cart-six-ochre.vercel.app/
+
+
+📌 Future Improvements:-
+
+🧾 Add checkout page
+💾 Persist cart using localStorage
+🔐 Add authentication system
+🛍️ Connect with backend API
+
+
+👨‍💻 Author
+MD Nur Alom Khan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
