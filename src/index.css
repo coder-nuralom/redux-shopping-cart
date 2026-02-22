@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.container {
+  width: 82% !important;
+}
+
+@media (max-width: 575px) {
+  .container {
+    width: 95% !important;
+  }
+}
